@@ -1,2 +1,2 @@
 # cerrajeria-nito
-Propuesta web de demostración
+Web personalizada de Cerrajería Nito. Vista preliminar noindex.
